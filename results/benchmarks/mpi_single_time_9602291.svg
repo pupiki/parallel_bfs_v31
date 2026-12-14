@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="38" text-anchor="middle" font-size="22" font-family="Arial" font-weight="bold">One-node MPI execution time</text>
+<line x1="90" y1="530.00" x2="765" y2="530.00" stroke="#dddddd"/>
+<text x="78" y="535.00" text-anchor="end" font-size="12" font-family="Arial">0.000</text>
+<line x1="90" y1="441.00" x2="765" y2="441.00" stroke="#dddddd"/>
+<text x="78" y="446.00" text-anchor="end" font-size="12" font-family="Arial">0.234</text>
+<line x1="90" y1="352.00" x2="765" y2="352.00" stroke="#dddddd"/>
+<text x="78" y="357.00" text-anchor="end" font-size="12" font-family="Arial">0.468</text>
+<line x1="90" y1="263.00" x2="765" y2="263.00" stroke="#dddddd"/>
+<text x="78" y="268.00" text-anchor="end" font-size="12" font-family="Arial">0.701</text>
+<line x1="90" y1="174.00" x2="765" y2="174.00" stroke="#dddddd"/>
+<text x="78" y="179.00" text-anchor="end" font-size="12" font-family="Arial">0.935</text>
+<line x1="90" y1="85.00" x2="765" y2="85.00" stroke="#dddddd"/>
+<text x="78" y="90.00" text-anchor="end" font-size="12" font-family="Arial">1.169</text>
+<line x1="90.00" y1="85" x2="90.00" y2="530" stroke="#eeeeee"/>
+<text x="90.00" y="554" text-anchor="middle" font-size="12" font-family="Arial">1</text>
+<line x1="97.11" y1="85" x2="97.11" y2="530" stroke="#eeeeee"/>
+<text x="97.11" y="554" text-anchor="middle" font-size="12" font-family="Arial">2</text>
+<line x1="111.32" y1="85" x2="111.32" y2="530" stroke="#eeeeee"/>
+<text x="111.32" y="554" text-anchor="middle" font-size="12" font-family="Arial">4</text>
+<line x1="139.74" y1="85" x2="139.74" y2="530" stroke="#eeeeee"/>
+<text x="139.74" y="554" text-anchor="middle" font-size="12" font-family="Arial">8</text>
+<line x1="196.58" y1="85" x2="196.58" y2="530" stroke="#eeeeee"/>
+<text x="196.58" y="554" text-anchor="middle" font-size="12" font-family="Arial">16</text>
+<line x1="253.42" y1="85" x2="253.42" y2="530" stroke="#eeeeee"/>
+<text x="253.42" y="554" text-anchor="middle" font-size="12" font-family="Arial">24</text>
+<line x1="310.26" y1="85" x2="310.26" y2="530" stroke="#eeeeee"/>
+<text x="310.26" y="554" text-anchor="middle" font-size="12" font-family="Arial">32</text>
+<line x1="423.95" y1="85" x2="423.95" y2="530" stroke="#eeeeee"/>
+<text x="423.95" y="554" text-anchor="middle" font-size="12" font-family="Arial">48</text>
+<line x1="537.63" y1="85" x2="537.63" y2="530" stroke="#eeeeee"/>
+<text x="537.63" y="554" text-anchor="middle" font-size="12" font-family="Arial">64</text>
+<line x1="651.32" y1="85" x2="651.32" y2="530" stroke="#eeeeee"/>
+<text x="651.32" y="554" text-anchor="middle" font-size="12" font-family="Arial">80</text>
+<line x1="765.00" y1="85" x2="765.00" y2="530" stroke="#eeeeee"/>
+<text x="765.00" y="554" text-anchor="middle" font-size="12" font-family="Arial">96</text>
+<line x1="90" y1="85" x2="90" y2="530" stroke="#333" stroke-width="2"/>
+<line x1="90" y1="530" x2="765" y2="530" stroke="#333" stroke-width="2"/>
+<text x="427.5" y="592" text-anchor="middle" font-size="15" font-family="Arial">Number of MPI processes</text>
+<text x="24" y="307.5" text-anchor="middle" font-size="15" font-family="Arial" transform="rotate(-90 24 307.5)">Time (seconds)</text>
+<polyline points="90.00,516.84 97.11,510.01 111.32,511.35 139.74,509.93 196.58,505.38 253.42,497.46 310.26,490.42 423.95,470.99 537.63,469.69 651.32,465.29 765.00,456.63" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="90.00" cy="516.84" r="3.5" fill="#2563eb"/>
+<circle cx="97.11" cy="510.01" r="3.5" fill="#2563eb"/>
+<circle cx="111.32" cy="511.35" r="3.5" fill="#2563eb"/>
+<circle cx="139.74" cy="509.93" r="3.5" fill="#2563eb"/>
+<circle cx="196.58" cy="505.38" r="3.5" fill="#2563eb"/>
+<circle cx="253.42" cy="497.46" r="3.5" fill="#2563eb"/>
+<circle cx="310.26" cy="490.42" r="3.5" fill="#2563eb"/>
+<circle cx="423.95" cy="470.99" r="3.5" fill="#2563eb"/>
+<circle cx="537.63" cy="469.69" r="3.5" fill="#2563eb"/>
+<circle cx="651.32" cy="465.29" r="3.5" fill="#2563eb"/>
+<circle cx="765.00" cy="456.63" r="3.5" fill="#2563eb"/>
+<polyline points="90.00,232.56 97.11,199.51 111.32,296.89 139.74,321.23 196.58,289.18 253.42,254.51 310.26,208.33 423.95,149.19 537.63,152.58 651.32,160.39 765.00,143.04" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="90.00" cy="232.56" r="3.5" fill="#16a34a"/>
+<circle cx="97.11" cy="199.51" r="3.5" fill="#16a34a"/>
+<circle cx="111.32" cy="296.89" r="3.5" fill="#16a34a"/>
+<circle cx="139.74" cy="321.23" r="3.5" fill="#16a34a"/>
+<circle cx="196.58" cy="289.18" r="3.5" fill="#16a34a"/>
+<circle cx="253.42" cy="254.51" r="3.5" fill="#16a34a"/>
+<circle cx="310.26" cy="208.33" r="3.5" fill="#16a34a"/>
+<circle cx="423.95" cy="149.19" r="3.5" fill="#16a34a"/>
+<circle cx="537.63" cy="152.58" r="3.5" fill="#16a34a"/>
+<circle cx="651.32" cy="160.39" r="3.5" fill="#16a34a"/>
+<circle cx="765.00" cy="143.04" r="3.5" fill="#16a34a"/>
+<polyline points="90.00,520.19 97.11,520.19 111.32,520.19 139.74,520.19 196.58,520.19 253.42,520.19 310.26,520.19 423.95,520.19 537.63,520.19 651.32,520.19 765.00,520.19" fill="none" stroke="#6b7280" stroke-width="3" stroke-dasharray="8,5"/>
+<line x1="790" y1="110" x2="825" y2="110" stroke="#2563eb" stroke-width="3"/>
+<text x="835" y="115" font-size="13" font-family="Arial">C MPI</text>
+<line x1="790" y1="142" x2="825" y2="142" stroke="#16a34a" stroke-width="3"/>
+<text x="835" y="147" font-size="13" font-family="Arial">Python MPI</text>
+<line x1="790" y1="174" x2="825" y2="174" stroke="#6b7280" stroke-width="3" stroke-dasharray="8,5"/>
+<text x="835" y="179" font-size="13" font-family="Arial">Sequential</text>
+</svg>

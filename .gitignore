@@ -1,0 +1,48 @@
+# Compiled binaries and build artifacts
+/bin/
+*.o
+*.a
+*.so
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Backup and temporary files
+*.bak
+*.tmp
+*~
+*.swp
+
+# Slurm logs
+/logs/*
+!/logs/.gitkeep
+
+# Generated smoke-test outputs
+/results/hpc_smoke/
+/results/hpc_large_smoke/
+/results/ucx_bfs/
+/results/demo/
+
+# Temporary MPI benchmark directories
+/results/benchmarks/mpi_tmp_*/
+
+# Incomplete benchmark attempts
+/results/benchmarks/*9599719*
+/results/benchmarks/*9601327*
+/results/benchmarks/*9601967*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+/results/benchmarks/*9599723*
+
+# Local diagnostic and obsolete scripts
+/python/mpi_probe.py
+/src/mpi/mpi_transport_test.c
+/scripts/ucx*.slurm
+/scripts/smoke_test.slurm
+/scripts/demo_bfs.slurm
+/scripts/generate_random_graph.py
